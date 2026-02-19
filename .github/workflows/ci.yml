@@ -15,5 +15,5 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
-      - name: Run Dockerized Integration Tests
-        run: npm run docker:test
+      - name: Run Integration Tests
+        run: npm test
